@@ -12,7 +12,7 @@ COPY . .
 ARG TARGETOS TARGETARCH
 RUN make GOOS=$TARGETOS GOARCH=$TARGETARCH build
 
-FROM alpine:3.24.1
+FROM alpine:3.25.1
 LABEL maintainer="Tom Helander <thomas.helander@gmail.com>"
 
 WORKDIR /app
