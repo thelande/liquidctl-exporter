@@ -1,4 +1,4 @@
-FROM --platform=${BUILDPLATFORM} golang:1.26-alpine AS builder
+FROM --platform=${BUILDPLATFORM} golang:1.27-alpine AS builder
 LABEL maintainer="Tom Helander <thomas.helander@gmail.com>"
 
 RUN apk add make curl git
